@@ -1,4 +1,4 @@
-# 🍯 Honeypot SSH con Cowrie en Ubuntu Server 24.04
+# Honeypot SSH con Cowrie en Ubuntu Server 24.04
 
 Práctica de laboratorio en la que se despliega un **honeypot SSH** (trampa SSH) con [Cowrie](https://github.com/cowrie/cowrie) sobre Docker, en una red aislada de VirtualBox. El SSH real del servidor se mueve a otro puerto y el puerto 22 se redirige a la "terminal falsa", de forma que cualquier atacante que intente acceder cae en el honeypot, donde se registran sus credenciales e intentos.
 
@@ -6,7 +6,7 @@ Práctica de laboratorio en la que se despliega un **honeypot SSH** (trampa SSH)
 
 ---
 
-## 📌 Objetivos
+##  Objetivos
 
 - Preparar un entorno de pruebas con dos máquinas virtuales en una red NAT aislada.
 - Desplegar Cowrie en un contenedor Docker.
@@ -15,7 +15,7 @@ Práctica de laboratorio en la que se despliega un **honeypot SSH** (trampa SSH)
 
 ---
 
-## 🧱 Arquitectura del laboratorio
+##  Arquitectura del laboratorio
 
 ```
 ┌──────────────────────┐        Red NAT aislada "Redprueba" (10.0.2.0/24)        ┌──────────────────────────────┐
@@ -28,7 +28,7 @@ Práctica de laboratorio en la que se despliega un **honeypot SSH** (trampa SSH)
 
 ---
 
-## 🛠️ Requisitos
+##  Requisitos
 
 - PC con **8 GB de RAM** mínimo (16 GB recomendado) y unos **40 GB libres**.
 - [VirtualBox](https://www.virtualbox.org/) o VMware Workstation Player.
@@ -37,7 +37,7 @@ Práctica de laboratorio en la que se despliega un **honeypot SSH** (trampa SSH)
 
 ---
 
-## 🚀 Desarrollo paso a paso
+##  Desarrollo paso a paso
 
 ### 1. Crear la red aislada en VirtualBox
 
@@ -193,37 +193,13 @@ Los logs también quedan guardados en la carpeta `~/cowrie/log`.
 
 ---
 
-## 📊 Resultados
+##  Resultados
 
 - ✅ El SSH real queda escuchando en el puerto **3456**.
 - ✅ El puerto **22** redirige al honeypot Cowrie.
 - ✅ El atacante accede a una terminal falsa y ejecuta comandos que no afectan al sistema real.
 - ✅ El honeypot registra la IP de origen, las credenciales usadas y todos los comandos introducidos.
 
----
-
-## 📁 Estructura del repositorio
-
-```
-honeypot-ssh-cowrie/
-├── README.md              # Este documento
-├── docs/
-│   └── Honeypot-shh.pdf   # Documento original de la práctica
-└── img/                   # Capturas de pantalla de cada paso
-```
-
----
-
-## 📚 Referencias
-
-- [Cowrie – GitHub](https://github.com/cowrie/cowrie)
-- [Kali Linux](https://www.kali.org/)
-- [Ubuntu Server](https://ubuntu.com/download/server)
-- [VirtualBox](https://www.virtualbox.org/)
-
----
-
-## 👤 Autor
 
 Trabajo realizado como práctica de seguridad informática en un entorno de laboratorio.
 

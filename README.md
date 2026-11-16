@@ -18,12 +18,12 @@ Práctica de laboratorio en la que se despliega un **honeypot SSH** (trampa SSH)
 ##  Arquitectura del laboratorio
 
 ```
-┌──────────────────────┐        Red NAT aislada "Redprueba" (10.0.2.0/24)        ┌──────────────────────────────┐
-│  Kali Linux (atacante)│ ─────────────────────────────────────────────────────▶ │ Ubuntu Server 24.04 (víctima) │
-│  10.0.2.4             │   ssh -p 22 usuario@10.0.2.3                           │  10.0.2.3                     │
-└──────────────────────┘                                                         │  - Puerto 22   → Cowrie (honeypot)
-                                                                                 │  - Puerto 3456 → SSH real     │
-                                                                                 └──────────────────────────────┘
+┌──────────────────────┐        Red NAT aislada "Redprueba" (10.0.2.0/24)        ┌────────────────────────────────────┐
+│  Kali Linux (atacante)│ ─────────────────────────────────────────────────────▶ │ Ubuntu Server 24.04 (víctima)     │
+│  10.0.2.4             │   ssh -p 22 usuario@10.0.2.3                           │  10.0.2.3                          │
+└──────────────────────┘                                                         │  - Puerto 22   → Cowrie (honeypot) │
+                                                                                 │  - Puerto 3456 → SSH real          │
+                                                                                 └────────────────────────────────────┘
 ```
 
 ---

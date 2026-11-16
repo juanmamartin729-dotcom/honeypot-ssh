@@ -203,6 +203,6 @@ Los logs también quedan guardados en la carpeta `~/cowrie/log`.
 
 Trabajo realizado como práctica de seguridad informática en un entorno de laboratorio.
 
-## 📄 Licencia
+## Licencia
 
-Documentación bajo licencia [MIT](LICENSE) (o la que elijas). Cowrie se distribuye bajo su propia licencia.
+Documentación bajo licencia [MIT](LICENSE) 

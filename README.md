@@ -5,7 +5,8 @@ Práctica de laboratorio en la que se despliega un **honeypot SSH** (trampa SSH)
 > ⚠️ **Aviso:** todo el trabajo se ha realizado en un entorno de pruebas aislado. No expongas un honeypot ni estas configuraciones a Internet sin entender los riesgos y sin un aislamiento adecuado.
 
 ---
-
+> 📄 **Documentación completa con capturas:** [Honeypot-SSH-Cowrie.pdf](Honeypot-SSH-Cowrie.pdf)
+---
 ##  Objetivos
 
 - Preparar un entorno de pruebas con dos máquinas virtuales en una red NAT aislada.

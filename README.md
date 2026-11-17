@@ -95,11 +95,11 @@ El estado debe mostrar `active (running)` y el log debe indicar que escucha en e
 ### 4. Instalar Docker
 
 ```bash
-sudo apt install docker.io docker-compose-v2 -y
+sudo apt install docker.io -y
 sudo systemctl enable --now docker
 ```
 
-Comprueba la versión de Docker instalada:
+Comprueba la versión instalada:
 
 ```bash
 sudo docker --version
